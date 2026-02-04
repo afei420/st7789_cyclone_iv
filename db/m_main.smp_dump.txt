@@ -1,0 +1,8 @@
+
+State Machine - |m_main|m_st7789_disp:d1|m_spi:spi0|r_state
+Name r_state.000011 r_state.000010 r_state.000000 r_state.000001 r_state.000100 
+r_state.000001 0 0 0 0 0 
+r_state.000000 0 0 1 1 0 
+r_state.000010 0 1 0 1 0 
+r_state.000011 1 0 0 1 0 
+r_state.000100 0 0 0 1 1 

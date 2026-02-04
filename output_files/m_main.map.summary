@@ -1,0 +1,14 @@
+Analysis & Synthesis Status : Successful - Tue Feb 03 09:08:12 2026
+Quartus Prime Version : 18.1.0 Build 625 09/12/2018 SJ Standard Edition
+Revision Name : m_main
+Top-level Entity Name : m_main
+Family : Cyclone IV E
+Total logic elements : 271
+    Total combinational functions : 269
+    Dedicated logic registers : 177
+Total registers : 177
+Total pins : 11
+Total virtual pins : 0
+Total memory bits : 0
+Embedded Multiplier 9-bit elements : 0
+Total PLLs : 0

@@ -1,0 +1,16 @@
+Fitter Status : Successful - Tue Feb 03 09:08:22 2026
+Quartus Prime Version : 18.1.0 Build 625 09/12/2018 SJ Standard Edition
+Revision Name : m_main
+Top-level Entity Name : m_main
+Family : Cyclone IV E
+Device : EP4CE15F17C8
+Timing Models : Final
+Total logic elements : 271 / 15,408 ( 2 % )
+    Total combinational functions : 269 / 15,408 ( 2 % )
+    Dedicated logic registers : 177 / 15,408 ( 1 % )
+Total registers : 177
+Total pins : 11 / 166 ( 7 % )
+Total virtual pins : 0
+Total memory bits : 0 / 516,096 ( 0 % )
+Embedded Multiplier 9-bit elements : 0 / 112 ( 0 % )
+Total PLLs : 0 / 4 ( 0 % )

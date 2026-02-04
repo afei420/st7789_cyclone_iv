@@ -1,0 +1,45 @@
+{
+	"partitions" : [
+		{
+			"name" : "Top",
+			"pins" : [
+				{
+					"name" : "w_led[0]",
+					"strict" : false
+				},
+				{
+					"name" : "w_led[1]",
+					"strict" : false
+				},
+				{
+					"name" : "w_led[2]",
+					"strict" : false
+				},
+				{
+					"name" : "w_led[3]",
+					"strict" : false
+				},
+				{
+					"name" : "st7789_SDA",
+					"strict" : false
+				},
+				{
+					"name" : "st7789_SCL",
+					"strict" : false
+				},
+				{
+					"name" : "st7789_DC",
+					"strict" : false
+				},
+				{
+					"name" : "st7789_RES",
+					"strict" : false
+				},
+				{
+					"name" : "w_clk",
+					"strict" : false
+				}
+			]
+		}
+	]
+}
